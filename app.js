@@ -194,7 +194,9 @@ function cardEl(item, isBest) {
   const priceB = document.createElement('b');
   priceB.textContent = `총 ${won(item.totalPrice)}원`;
   total.appendChild(priceB);
-  const shipTxt = Number(item.shipping) > 0 ? ` + 배송 ${won(item.shipping)}원` : ' · 무료배송';
+  const shipTxt = Number(item.shipping) > 0
+    ? ` + 배송 ${won(item.shipping)}원`
+    : (Number(item.totalPrice) < 19800 ? ' · 19,800원 미만 배송비 별도' : ' · 무료배송');
   total.appendChild(document.createTextNode(`${shipTxt} · 총 ${won(item.totalCount)}매`));
   li.appendChild(total);
 
