@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T23:59:00+09:00",
+  "updatedAt": "2026-12-05T01:36:51+09:00",
   "dataNote": "쿠팡 비로그인 일반 노출가(로그인 없이 누구나 보는 일반 판매가·기본 즉시할인가)를 기준으로 수집했습니다. 와우회원 전용가, 와우 가입 쿠폰·웰컴백 쿠폰처럼 계정에만 적용되는 할인, 카드 할인은 제외했고, 실제 결제 금액은 쿠폰·카드할인·배송 조건에 따라 달라질 수 있습니다. 로켓배송 상품이라도 19,800원 미만이면 비회원(비로그인) 구매 시 배송비가 별도로 부과될 수 있어, 표시 단가는 배송비를 넣지 않은 값입니다. 모든 가격·링크는 쿠팡 상품 페이지(또는 쿠팡 검색 결과)로 연결됩니다.",
   "items": [
     {
@@ -266,25 +266,6 @@
       "url": "https://www.coupang.com/vp/products/9179414905?itemId=27067612813",
       "partnerUrl": "https://link.coupang.com/a/iPvH1ZYMg0",
       "note": "특대형 12~17kg · 로켓배송 무료 · 일반판매가 37% 42,900원 기준(39% 쿠폰할인가 41,610원은 기준가에서 제외)",
-      "checkedAt": "2026-12-04"
-    },
-    {
-      "id": "penelope-thin-air-7-boy",
-      "category": "diaper",
-      "brand": "페넬로페",
-      "name": "페넬로페 씬씬씬 에어슬림 플러스 팬티형 기저귀 (남아)",
-      "stage": 7,
-      "type": "팬티형",
-      "form": null,
-      "packLabel": "총 84매",
-      "totalCount": 84,
-      "totalPrice": 52900,
-      "shipping": 0,
-      "seller": "쿠팡 로켓배송",
-      "unitPrice": 630,
-      "url": "https://www.coupang.com/np/search?q=%ED%8E%98%EB%84%AC%EB%A1%9C%ED%8E%98%20%EC%94%AC%EC%94%AC%EC%94%AC%20%EC%97%90%EC%96%B4%EC%8A%AC%EB%A6%BC%20%ED%94%8C%EB%9F%AC%EC%8A%A4%20%ED%8C%AC%ED%8B%B0%207%EB%8B%A8%EA%B3%84",
-      "partnerUrl": "https://link.coupang.com/a/iPvNjosCPY",
-      "note": "7단계 특점보 · 쿠팡 검색 결과로 연결",
       "checkedAt": "2026-12-04"
     },
     {
