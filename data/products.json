@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:58:00+09:00",
+  "updatedAt": "2026-12-04T23:59:00+09:00",
   "dataNote": "쿠팡 비로그인 일반 노출가(로그인 없이 누구나 보는 일반 판매가·기본 즉시할인가)를 기준으로 수집했습니다. 와우회원 전용가, 와우 가입 쿠폰·웰컴백 쿠폰처럼 계정에만 적용되는 할인, 카드 할인은 제외했고, 실제 결제 금액은 쿠폰·카드할인·배송 조건에 따라 달라질 수 있습니다. 로켓배송 상품이라도 19,800원 미만이면 비회원(비로그인) 구매 시 배송비가 별도로 부과될 수 있어, 표시 단가는 배송비를 넣지 않은 값입니다. 모든 가격·링크는 쿠팡 상품 페이지(또는 쿠팡 검색 결과)로 연결됩니다.",
   "items": [
     {
@@ -69,13 +69,13 @@
       "form": null,
       "packLabel": "30매 × 4팩 = 총 120매",
       "totalCount": 120,
-      "totalPrice": 63600,
+      "totalPrice": 63870,
       "shipping": 0,
-      "seller": "쿠팡",
-      "unitPrice": 530,
-      "url": "https://www.coupang.com/np/search?q=%ED%82%A8%EB%8F%84%20%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84%20%EC%98%A4%EC%8A%AC%EB%A6%BC%20%EC%8D%B8%EB%A8%B8%ED%8C%AC%ED%8B%B0%206%EB%8B%A8%EA%B3%84%20120%EB%A7%A4",
+      "seller": "쿠팡 로켓배송",
+      "unitPrice": 532,
+      "url": "https://www.coupang.com/vp/products/6525616424?itemId=14475975539&vendorItemId=81719260366",
       "partnerUrl": "https://link.coupang.com/a/iPvLvG8roy",
-      "note": "6단계 14~19kg · 일반판매가 63,600원 기준(3% 할인 종료, 와우회원가 61,690원은 기준가에서 제외)",
+      "note": "6단계 14~19kg · 일반판매가 63,870원 기준(3% 할인가 61,950원은 기준가에서 제외)",
       "checkedAt": "2026-12-04"
     },
     {
@@ -183,13 +183,13 @@
       "form": null,
       "packLabel": "60매 × 2팩 = 총 120매",
       "totalCount": 120,
-      "totalPrice": 50780,
+      "totalPrice": 50830,
       "shipping": 0,
       "seller": "쿠팡 로켓배송",
-      "unitPrice": 423,
-      "url": "https://www.coupang.com/vp/products/8353195786",
-      "partnerUrl": "https://link.coupang.com/a/iPsMO9OoBU",
-      "note": "대형 9~13kg · 밴드형 중 최저 단가 · 2,380원 상품쿠폰 적용 시 48,400원(단가 기준은 쿠폰 제외)",
+      "unitPrice": 424,
+      "url": "https://www.coupang.com/vp/products/8353195786?itemId=19185578729&vendorItemId=93708890651",
+      "partnerUrl": "https://link.coupang.com/a/jc7YA31yTY",
+      "note": "대형 9~13kg · 밴드형 중 최저 단가 · 2,430원 상품쿠폰 적용 시 48,400원(단가 기준은 쿠폰 제외)",
       "checkedAt": "2026-12-04"
     },
     {
@@ -225,7 +225,7 @@
       "shipping": 0,
       "seller": "쿠팡 로켓배송",
       "unitPrice": 499,
-      "url": "https://www.coupang.com/vp/products/7779133442",
+      "url": "https://www.coupang.com/vp/products/7779133442?itemId=21020687990",
       "partnerUrl": "https://link.coupang.com/a/iPs79TKvp6",
       "note": "특대형 12~17kg · 리뷰 5.8만건",
       "checkedAt": "2026-12-04"
@@ -259,13 +259,13 @@
       "form": null,
       "packLabel": "34매 × 3팩 = 총 102매",
       "totalCount": 102,
-      "totalPrice": 42210,
+      "totalPrice": 42900,
       "shipping": 0,
       "seller": "쿠팡 로켓배송",
-      "unitPrice": 414,
-      "url": "https://www.coupang.com/vp/products/9179414905",
+      "unitPrice": 421,
+      "url": "https://www.coupang.com/vp/products/9179414905?itemId=27067612813",
       "partnerUrl": "https://link.coupang.com/a/iPvH1ZYMg0",
-      "note": "특대형 12~17kg · 로켓배송 무료 · 일반판매가 38% 42,210원 기준(와우쿠폰할인가 40% 40,900원은 기준가에서 제외)",
+      "note": "특대형 12~17kg · 로켓배송 무료 · 일반판매가 37% 42,900원 기준(39% 쿠폰할인가 41,610원은 기준가에서 제외)",
       "checkedAt": "2026-12-04"
     },
     {
@@ -320,8 +320,8 @@
       "shipping": 0,
       "seller": "쿠팡 로켓배송",
       "unitPrice": 13,
-      "url": "https://www.coupang.com/np/search?q=%EB%B2%A0%EB%B2%A0%EC%88%B2%20%EC%98%A4%EB%A6%AC%EC%A7%84%20%EC%9C%A0%EC%95%84%EB%AC%BC%ED%8B%B0%EC%8A%88%20%EC%BA%A1%ED%98%95%20100%EB%A7%A4%2010%EA%B0%9C",
-      "partnerUrl": "https://link.coupang.com/a/iPvQGOl21Q",
+      "url": "https://www.coupang.com/vp/products/7455919074?itemId=24108242235&vendorItemId=85984112985",
+      "partnerUrl": "https://link.coupang.com/a/jc7Z1zbmk8",
       "note": "50gsm · 정가 17,900원에서 25% 할인",
       "checkedAt": "2026-12-04"
     },
@@ -339,7 +339,7 @@
       "shipping": 0,
       "seller": "쿠팡 로켓배송",
       "unitPrice": 35,
-      "url": "https://www.coupang.com/vp/products/6532149469",
+      "url": "https://www.coupang.com/vp/products/6532149469?itemId=6922145055&vendorItemId=3096887843",
       "partnerUrl": "https://link.coupang.com/a/iPtbd2kbsW",
       "note": "75gsm · 리뷰 11.9만건 · 로켓배송 무료",
       "checkedAt": "2026-12-04"
@@ -358,9 +358,9 @@
       "shipping": 0,
       "seller": "쿠팡 로켓배송",
       "unitPrice": 24,
-      "url": "https://www.coupang.com/vp/products/7904856969",
-      "partnerUrl": "https://link.coupang.com/a/iPsQ5rdh36",
-      "note": "70gsm 엠보싱 · 정가 22,900원에서 25% 할인 · 700매 구성 로켓배송 복구(12/4 도착)",
+      "url": "https://www.coupang.com/vp/products/7904856969?itemId=21674703016",
+      "partnerUrl": "https://link.coupang.com/a/jc77FTbjhc",
+      "note": "70gsm 엠보싱 · 정가 22,900원에서 26% 16,990원(1,000원 쿠폰 적용 시 15,990원) · 700매 구성 로켓배송",
       "checkedAt": "2026-12-04"
     },
     {
@@ -377,7 +377,7 @@
       "shipping": 0,
       "seller": "쿠팡 로켓배송",
       "unitPrice": 13,
-      "url": "https://www.coupang.com/np/search?q=%EB%B2%A0%EB%B2%A0%EC%95%99%20%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90%20%ED%94%8C%EB%9F%AC%EC%8A%A4%20%EC%9C%A0%EC%95%84%EB%AC%BC%ED%8B%B0%EC%8A%88%20%EC%BA%A1%ED%98%95%20100%EB%A7%A4%2010%EA%B0%9C",
+      "url": "https://www.coupang.com/vp/products/7857883733?itemId=21436012405&vendorItemId=3091339209",
       "partnerUrl": "https://link.coupang.com/a/iPvSqMP2gC",
       "note": "55gsm · 리뷰 36만건 · 정가 24,900원에서 46% 할인",
       "checkedAt": "2026-12-04"
@@ -396,8 +396,8 @@
       "shipping": 0,
       "seller": "쿠팡 로켓배송",
       "unitPrice": 12,
-      "url": "https://www.coupang.com/np/search?q=%EC%BD%94%EB%A9%A7%20%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98%20%EC%95%84%EA%B8%B0%EB%AC%BC%ED%8B%B0%EC%8A%88%20%EC%97%A0%EB%B3%B4%EC%8B%B1%20%EC%BA%A1%ED%98%95%20100%EB%A7%A4%2010%EA%B0%9C",
-      "partnerUrl": "https://link.coupang.com/a/iPvTRU4h3s",
+      "url": "https://www.coupang.com/vp/products/252301180?itemId=795038805",
+      "partnerUrl": "https://link.coupang.com/a/jc78EDk85c",
       "note": "55gsm · 저자극 더마테스트 · 정가 23,900원에서 51% 할인",
       "checkedAt": "2026-12-04"
     },
@@ -411,13 +411,13 @@
       "form": "캡형",
       "packLabel": "100매 × 10팩 = 총 1,000매",
       "totalCount": 1000,
-      "totalPrice": 10080,
+      "totalPrice": 9980,
       "shipping": 0,
       "seller": "쿠팡 로켓배송",
       "unitPrice": 10,
-      "url": "https://www.coupang.com/np/search?q=%EB%A6%AC%EB%B2%A4%EC%8A%A4%20%ED%93%A8%EC%96%B4%EC%9B%8C%ED%84%B0%20%EC%95%84%EA%B8%B0%EB%AC%BC%ED%8B%B0%EC%8A%88%20%EC%97%A0%EB%B3%B4%EC%8B%B1%20%EC%BA%A1%ED%98%95%20100%EB%A7%A4%2010%EA%B0%9C",
-      "partnerUrl": "https://link.coupang.com/a/iPvVTEkHIq",
-      "note": "50gsm · 정가 18,900원에서 46% 할인",
+      "url": "https://www.coupang.com/vp/products/8466035425?itemId=24495587313&vendorItemId=91508759661",
+      "partnerUrl": "https://link.coupang.com/a/jc7116orAG",
+      "note": "50gsm · 일반판매가 47% 9,980원(1매당 10원) · 1,000매 구성",
       "checkedAt": "2026-12-04"
     },
     {
@@ -434,8 +434,8 @@
       "shipping": 0,
       "seller": "쿠팡 로켓배송",
       "unitPrice": 16,
-      "url": "https://www.coupang.com/np/search?q=%EB%A6%AC%EB%B2%A4%EC%8A%A4%20%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98%20%EB%B8%94%EB%9E%99%EB%9D%BC%EB%B2%A8%20%EC%95%84%EA%B8%B0%20%EB%AC%BC%ED%8B%B0%EC%8A%88%20%EC%97%A0%EB%B3%B4%EC%8B%B1%20%EC%BA%A1%ED%98%95%2070%EB%A7%A4%2010%EA%B0%9C",
-      "partnerUrl": "https://link.coupang.com/a/iPvX4PLHr2",
+      "url": "https://www.coupang.com/vp/products/8685879220?itemId=25215120492&vendorItemId=92211592879",
+      "partnerUrl": "https://link.coupang.com/a/jc721b6xuS",
       "note": "70gsm 도톰한 엠보싱 · 정가 14,900원에서 24% 할인",
       "checkedAt": "2026-12-04"
     },
@@ -453,8 +453,8 @@
       "shipping": 0,
       "seller": "쿠팡 로켓배송",
       "unitPrice": 8,
-      "url": "https://www.coupang.com/np/search?q=%EB%B8%94%EB%A3%A8%EB%82%98%20%EB%B3%B8%20%ED%93%A8%EC%96%B4%20%EC%A0%80%EC%9E%90%EA%B7%B9%20%EB%AC%BC%ED%8B%B0%EC%8A%88%20%EC%BA%A1%ED%98%95%20100%EB%A7%A4%2010%EA%B0%9C",
-      "partnerUrl": "https://link.coupang.com/a/iPvZZHgHpA",
+      "url": "https://www.coupang.com/vp/products/9320256369?itemId=27623848954&vendorItemId=94586776590",
+      "partnerUrl": "https://link.coupang.com/a/jc738kaBe8",
       "note": "40gsm · 일반판매가 41% 7,860원(1매당 8원) · 와우 쿠폰 780원 적용 시 7,080원 · 1,000매 구성 중 최저 단가 유지",
       "checkedAt": "2026-12-04"
     },
@@ -472,8 +472,8 @@
       "shipping": 0,
       "seller": "쿠팡 로켓배송",
       "unitPrice": 37,
-      "url": "https://www.coupang.com/np/search?q=%EB%B8%8C%EB%9D%BC%EC%9A%B4%20%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90%20%ED%94%8C%EB%9F%AC%EC%8A%A4%20%ED%9C%B4%EB%8C%80%EC%9A%A9%20%EC%BA%A1%ED%98%95%2020%EB%A7%A4%2012%EA%B0%9C",
-      "partnerUrl": "https://link.coupang.com/a/iPv1yOYAO4",
+      "url": "https://www.coupang.com/vp/products/6489890342?itemId=14243089191&vendorItemId=4909734100",
+      "partnerUrl": "https://link.coupang.com/a/jc742eFRYW",
       "note": "55gsm 휴대용 · 외출용 소용량이라 1매당 단가 높음",
       "checkedAt": "2026-12-04"
     }
