@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T09:07:00+09:00",
+  "updatedAt": "2026-12-06T10:30:00+09:00",
   "dataNote": "쿠팡 비로그인 일반 노출가(로그인 없이 누구나 보는 일반 판매가·기본 즉시할인가)를 기준으로 수집했습니다. 와우회원 전용가, 와우 가입 쿠폰·웰컴백 쿠폰처럼 계정에만 적용되는 할인, 카드 할인은 제외했고, 실제 결제 금액은 쿠폰·카드할인·배송 조건에 따라 달라질 수 있습니다. 로켓배송 상품이라도 19,800원 미만이면 비회원(비로그인) 구매 시 배송비가 별도로 부과될 수 있어, 표시 단가는 배송비를 넣지 않은 값입니다. 모든 가격·링크는 쿠팡 상품 페이지(또는 쿠팡 검색 결과)로 연결됩니다.",
   "items": [
     {
@@ -69,13 +69,13 @@
       "form": null,
       "packLabel": "30매 × 4팩 = 총 120매",
       "totalCount": 120,
-      "totalPrice": 63870,
+      "totalPrice": 63940,
       "shipping": 0,
       "seller": "쿠팡 로켓배송",
-      "unitPrice": 532,
+      "unitPrice": 533,
       "url": "https://www.coupang.com/vp/products/6525616424?itemId=14475975539&vendorItemId=81719260366",
       "partnerUrl": "https://link.coupang.com/a/iPvLvG8roy",
-      "note": "6단계 14~19kg · 일반판매가 63,870원 기준(3% 할인가 61,950원은 기준가에서 제외)",
+      "note": "6단계 14~19kg · 일반판매가 63,940원 기준(3% 할인가 61,950원은 기준가에서 제외)",
       "checkedAt": "2026-12-06"
     },
     {
@@ -88,13 +88,13 @@
       "form": null,
       "packLabel": "총 120매",
       "totalCount": 120,
-      "totalPrice": 54570,
+      "totalPrice": 55250,
       "shipping": 0,
       "seller": "쿠팡 로켓배송",
-      "unitPrice": 455,
+      "unitPrice": 460,
       "url": "https://www.coupang.com/vp/products/8722070643?itemId=11345795398",
       "partnerUrl": "https://link.coupang.com/a/iKULUAbtxk",
-      "note": "대형(4단계) 밴드형 · 로켓배송 무료 · 역대 최저 45,000원 · 정가 67,000원에서 일반판매가 18% 기준(와우회원가 25% 50,200원)",
+      "note": "대형(4단계) 밴드형 · 로켓배송 무료 · 역대 최저 45,000원 · 정가 67,000원에서 일반판매가 17% 기준(와우 가입 쿠폰가 31,830원은 기준 제외)",
       "checkedAt": "2026-12-06"
     },
     {
@@ -164,13 +164,13 @@
       "form": null,
       "packLabel": "38매 × 2팩 = 총 76매",
       "totalCount": 76,
-      "totalPrice": 51660,
+      "totalPrice": 53300,
       "shipping": 0,
       "seller": "쿠팡 로켓배송",
-      "unitPrice": 680,
+      "unitPrice": 701,
       "url": "https://www.coupang.com/vp/products/9358055613?itemId=24634176466",
       "partnerUrl": "https://link.coupang.com/a/iPvCwLG7y0",
-      "note": "6단계 14~19kg 남아용 · 로켓배송 무료 · 같은 상품 152매(102,000원·671원/매)가 1매당 9원 저렴",
+      "note": "6단계 14~19kg 남아용 · 로켓배송 무료 · 같은 상품 152매(102,000원·671원/매)가 1매당 30원 저렴",
       "checkedAt": "2026-12-06"
     },
     {
@@ -392,13 +392,13 @@
       "form": "캡형",
       "packLabel": "100매 × 10팩 = 총 1,000매",
       "totalCount": 1000,
-      "totalPrice": 9980,
+      "totalPrice": 10080,
       "shipping": 0,
       "seller": "쿠팡 로켓배송",
       "unitPrice": 10,
       "url": "https://www.coupang.com/vp/products/8466035425?itemId=24495587313&vendorItemId=91508759661",
       "partnerUrl": "https://link.coupang.com/a/jc7116orAG",
-      "note": "50gsm · 일반판매가 47% 9,980원(1매당 10원) · 1,000매 구성",
+      "note": "50gsm · 일반판매가 46% 10,080원(1매당 10원) · 1,000매 구성",
       "checkedAt": "2026-12-06"
     },
     {
