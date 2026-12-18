@@ -52,6 +52,20 @@ function buyHref(item) {
   return item.url;
 }
 
+/* GA4 커스텀 이벤트: 쿠팡 상품/최저가 링크 클릭 추적 (gtag가 없으면 조용히 건너뜀) */
+function trackCoupangClick(item, linkType, linkUrl) {
+  if (typeof gtag !== 'function') return;
+  gtag('event', 'coupang_click', {
+    product_id: item.id,
+    product_name: item.name,
+    category: item.category,
+    category_label: CATEGORY_LABEL[item.category] || item.category,
+    brand: item.brand,
+    link_type: linkType,
+    link_url: linkUrl
+  });
+}
+
 /* 화면에 보여줄 때는 프로토콜을 떼고 도메인부터 보여줍니다. (link.coupang.com/a/...) */
 function prettyUrl(url) {
   const s = String(url || '').trim();
@@ -215,6 +229,7 @@ function cardEl(item, isBest) {
   buy.rel = config.partnersEnabled && item.partnerUrl ? 'sponsored noopener noreferrer' : 'noopener noreferrer';
   buy.textContent = config.buyButtonLabel || '쿠팡에서 보기';
   if (item.seller) buy.title = `${item.seller}에서 보기`;
+  buy.addEventListener('click', () => trackCoupangClick(item, 'buy_button', buy.href));
   foot.appendChild(buy);
 
   li.appendChild(foot);
@@ -243,6 +258,7 @@ function cardEl(item, isBest) {
     pUrl.rel = 'sponsored noopener noreferrer';
     pUrl.textContent = prettyUrl(partnerUrl);
     pUrl.title = partnerUrl;
+    pUrl.addEventListener('click', () => trackCoupangClick(item, 'partner_link', pUrl.href));
 
     partner.append(pBrand, pUrl);
     li.appendChild(partner);
